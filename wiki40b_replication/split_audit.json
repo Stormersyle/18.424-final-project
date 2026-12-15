@@ -1,0 +1,25 @@
+{
+  "revision": "06bfe584d8193cf58f79c6354ecc2a2b94a7deea",
+  "splits": {
+    "train": {
+      "rows": 2926536,
+      "distinct_wikidata_ids": 2926536,
+      "ordered_id_version_sha256": "2774ffc40d039f7b8b622d29105d2747e8de1ba9d4b9c8832eece3931cde768f"
+    },
+    "validation": {
+      "rows": 163597,
+      "distinct_wikidata_ids": 163597,
+      "ordered_id_version_sha256": "5e7201889030f8a238fda12fc5ed9d31820020003ff127dfe36fb57c19ed4c62"
+    },
+    "test": {
+      "rows": 162274,
+      "distinct_wikidata_ids": 162274,
+      "ordered_id_version_sha256": "3f973dc15db420141a82087244ada3119ca127c494a1da5b7114a02d109b4a69"
+    }
+  },
+  "wikidata_id_overlap": {
+    "train_test": 0,
+    "train_validation": 0,
+    "validation_test": 0
+  }
+}

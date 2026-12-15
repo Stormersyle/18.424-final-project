@@ -1,0 +1,8 @@
+{
+  "original_ranked_types": 25000,
+  "english_alphabetic_types": 609839,
+  "with_phoneme_count": 25000,
+  "figure_only_duration": 259,
+  "figure_plus_buckeye_duration": 25000,
+  "matched_across_language_models": 25000
+}

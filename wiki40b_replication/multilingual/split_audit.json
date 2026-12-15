@@ -1,0 +1,269 @@
+{
+  "revision": "06bfe584d8193cf58f79c6354ecc2a2b94a7deea",
+  "languages": {
+    "de": {
+      "articles": {
+        "train": 1554910,
+        "validation": 86068,
+        "test": 86594
+      },
+      "duplicate_ids": {
+        "train": 2,
+        "validation": 0,
+        "test": 0
+      },
+      "article_id_overlap": {
+        "train_validation": 0,
+        "train_test": 0,
+        "validation_test": 0
+      },
+      "article_id_version_overlap": {
+        "train_validation": 0,
+        "train_test": 0,
+        "validation_test": 0
+      }
+    },
+    "el": {
+      "articles": {
+        "train": 93596,
+        "validation": 5130,
+        "test": 5261
+      },
+      "duplicate_ids": {
+        "train": 0,
+        "validation": 0,
+        "test": 0
+      },
+      "article_id_overlap": {
+        "train_validation": 0,
+        "train_test": 0,
+        "validation_test": 0
+      },
+      "article_id_version_overlap": {
+        "train_validation": 0,
+        "train_test": 0,
+        "validation_test": 0
+      }
+    },
+    "es": {
+      "articles": {
+        "train": 872541,
+        "validation": 48592,
+        "test": 48764
+      },
+      "duplicate_ids": {
+        "train": 3,
+        "validation": 0,
+        "test": 0
+      },
+      "article_id_overlap": {
+        "train_validation": 0,
+        "train_test": 0,
+        "validation_test": 0
+      },
+      "article_id_version_overlap": {
+        "train_validation": 0,
+        "train_test": 0,
+        "validation_test": 0
+      }
+    },
+    "et": {
+      "articles": {
+        "train": 114464,
+        "validation": 6351,
+        "test": 6205
+      },
+      "duplicate_ids": {
+        "train": 1,
+        "validation": 0,
+        "test": 0
+      },
+      "article_id_overlap": {
+        "train_validation": 0,
+        "train_test": 0,
+        "validation_test": 0
+      },
+      "article_id_version_overlap": {
+        "train_validation": 0,
+        "train_test": 0,
+        "validation_test": 0
+      }
+    },
+    "fi": {
+      "articles": {
+        "train": 255822,
+        "validation": 13962,
+        "test": 14179
+      },
+      "duplicate_ids": {
+        "train": 0,
+        "validation": 0,
+        "test": 0
+      },
+      "article_id_overlap": {
+        "train_validation": 0,
+        "train_test": 0,
+        "validation_test": 0
+      },
+      "article_id_version_overlap": {
+        "train_validation": 0,
+        "train_test": 0,
+        "validation_test": 0
+      }
+    },
+    "he": {
+      "articles": {
+        "train": 165359,
+        "validation": 9231,
+        "test": 9344
+      },
+      "duplicate_ids": {
+        "train": 0,
+        "validation": 0,
+        "test": 0
+      },
+      "article_id_overlap": {
+        "train_validation": 0,
+        "train_test": 0,
+        "validation_test": 0
+      },
+      "article_id_version_overlap": {
+        "train_validation": 0,
+        "train_test": 0,
+        "validation_test": 0
+      }
+    },
+    "it": {
+      "articles": {
+        "train": 732609,
+        "validation": 40684,
+        "test": 40443
+      },
+      "duplicate_ids": {
+        "train": 0,
+        "validation": 0,
+        "test": 0
+      },
+      "article_id_overlap": {
+        "train_validation": 0,
+        "train_test": 0,
+        "validation_test": 0
+      },
+      "article_id_version_overlap": {
+        "train_validation": 0,
+        "train_test": 0,
+        "validation_test": 0
+      }
+    },
+    "ko": {
+      "articles": {
+        "train": 194977,
+        "validation": 10805,
+        "test": 10802
+      },
+      "duplicate_ids": {
+        "train": 0,
+        "validation": 0,
+        "test": 0
+      },
+      "article_id_overlap": {
+        "train_validation": 0,
+        "train_test": 0,
+        "validation_test": 0
+      },
+      "article_id_version_overlap": {
+        "train_validation": 0,
+        "train_test": 0,
+        "validation_test": 0
+      }
+    },
+    "nl": {
+      "articles": {
+        "train": 447555,
+        "validation": 25201,
+        "test": 24776
+      },
+      "duplicate_ids": {
+        "train": 0,
+        "validation": 0,
+        "test": 0
+      },
+      "article_id_overlap": {
+        "train_validation": 0,
+        "train_test": 0,
+        "validation_test": 0
+      },
+      "article_id_version_overlap": {
+        "train_validation": 0,
+        "train_test": 0,
+        "validation_test": 0
+      }
+    },
+    "no": {
+      "articles": {
+        "train": 190588,
+        "validation": 10547,
+        "test": 10588
+      },
+      "duplicate_ids": {
+        "train": 0,
+        "validation": 0,
+        "test": 0
+      },
+      "article_id_overlap": {
+        "train_validation": 0,
+        "train_test": 0,
+        "validation_test": 0
+      },
+      "article_id_version_overlap": {
+        "train_validation": 0,
+        "train_test": 0,
+        "validation_test": 0
+      }
+    },
+    "ru": {
+      "articles": {
+        "train": 926037,
+        "validation": 51287,
+        "test": 51885
+      },
+      "duplicate_ids": {
+        "train": 0,
+        "validation": 0,
+        "test": 0
+      },
+      "article_id_overlap": {
+        "train_validation": 0,
+        "train_test": 0,
+        "validation_test": 0
+      },
+      "article_id_version_overlap": {
+        "train_validation": 0,
+        "train_test": 0,
+        "validation_test": 0
+      }
+    },
+    "tr": {
+      "articles": {
+        "train": 142576,
+        "validation": 7845,
+        "test": 7890
+      },
+      "duplicate_ids": {
+        "train": 0,
+        "validation": 0,
+        "test": 0
+      },
+      "article_id_overlap": {
+        "train_validation": 0,
+        "train_test": 0,
+        "validation_test": 0
+      },
+      "article_id_version_overlap": {
+        "train_validation": 0,
+        "train_test": 0,
+        "validation_test": 0
+      }
+    }
+  }
+}

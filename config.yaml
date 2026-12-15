@@ -1,0 +1,15 @@
+seed: 42
+alternate_split_indices: [1, 2]
+expected_speakers: 40
+corpus: corpus
+model_id: distilbert/distilgpt2
+revision: 2290a62682d06624634c1f46a6ad5be0f47f38aa
+model_context: 512
+gap_seconds: 0.5
+phone_min_ms: 5
+phone_max_ms: 300
+phone_min_count: 10
+min_test_counts: [2, 5, 10, 20]
+type_caps: [25000, 10000]
+bootstrap_replicates: 199
+reference_rate: 1.0

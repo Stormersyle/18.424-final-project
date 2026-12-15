@@ -1,0 +1,16 @@
+{
+  "architecture": {
+    "decoder_layers": 6,
+    "decoder_embed_dim": 512,
+    "decoder_attention_heads": 8,
+    "decoder_ffn_embed_dim": 2048,
+    "share_decoder_input_output_embed": true,
+    "dropout": 0.1,
+    "decoder_normalize_before": false,
+    "decoder_learned_pos": false,
+    "max_context": 512
+  },
+  "hardware": "NVIDIA H100 80GB HBM3",
+  "torch": "2.8.0+cu129",
+  "smoke": true
+}

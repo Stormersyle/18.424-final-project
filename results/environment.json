@@ -1,0 +1,53 @@
+{
+  "config": {
+    "alternate_split_indices": [
+      1,
+      2
+    ],
+    "bootstrap_replicates": 199,
+    "corpus": "corpus",
+    "expected_speakers": 40,
+    "gap_seconds": 0.5,
+    "min_test_counts": [
+      2,
+      5,
+      10,
+      20
+    ],
+    "model_context": 512,
+    "model_id": "distilbert/distilgpt2",
+    "phone_max_ms": 300,
+    "phone_min_count": 10,
+    "phone_min_ms": 5,
+    "reference_rate": 1.0,
+    "revision": "2290a62682d06624634c1f46a6ad5be0f47f38aa",
+    "seed": 42,
+    "type_caps": [
+      25000,
+      10000
+    ]
+  },
+  "corpus_recordings": 255,
+  "corpus_speakers": 40,
+  "cuda": "12.9",
+  "gpu": "NVIDIA GeForce RTX 5090",
+  "model_revision": "2290a62682d06624634c1f46a6ad5be0f47f38aa",
+  "os": "Linux-6.8.0-149-generic-x86_64-with-glibc2.39",
+  "packages": {
+    "PyYAML": "6.0.2",
+    "cmudict": "1.1.1",
+    "huggingface-hub": "0.36.2",
+    "matplotlib": "3.10.1",
+    "numpy": "2.2.6",
+    "pandas": "2.2.3",
+    "pyarrow": "19.0.1",
+    "safetensors": "0.8.0",
+    "scipy": "1.15.3",
+    "tokenizers": "0.22.2",
+    "torch": "2.8.0+cu129",
+    "transformers": "4.56.2"
+  },
+  "python": "3.12.3",
+  "reference_commit": "56a865a00afc16bb160efa555e3f30d6aeae5533",
+  "tokenizer_revision": "2290a62682d06624634c1f46a6ad5be0f47f38aa"
+}

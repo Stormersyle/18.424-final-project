@@ -1,0 +1,17 @@
+{
+  "train": {
+    "articles": 2926536,
+    "whitespace_tokens": 1414940425,
+    "characters": 8646811702
+  },
+  "validation": {
+    "articles": 163597,
+    "whitespace_tokens": 79158934,
+    "characters": 483763757
+  },
+  "test": {
+    "articles": 162274,
+    "whitespace_tokens": 78391444,
+    "characters": 479032570
+  }
+}

@@ -1,0 +1,15 @@
+{
+  "espeak_ng_version": [
+    1,
+    51
+  ],
+  "kenlm_commit": "4cb443e60b7bf2c0ddf3c745378f76cb59e254e5",
+  "packages": {
+    "kenlm": "0.2.0",
+    "phonemizer": "3.3.0",
+    "pandas": "2.2.3",
+    "numpy": "1.26.4",
+    "scipy": "1.15.3",
+    "homoglyphs": "2.0.4"
+  }
+}

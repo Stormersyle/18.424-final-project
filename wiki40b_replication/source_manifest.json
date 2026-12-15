@@ -1,0 +1,121 @@
+{
+  "repository": "https://huggingface.co/datasets/google/wiki40b",
+  "revision": "06bfe584d8193cf58f79c6354ecc2a2b94a7deea",
+  "files": [
+    {
+      "path": "en/test-00000-of-00002.parquet",
+      "bytes": 154017168,
+      "sha256": "402aff678586bc2c9b8a0678d10557dddeb77d4c73fae774a6196ed39acdbd23"
+    },
+    {
+      "path": "en/test-00001-of-00002.parquet",
+      "bytes": 155275430,
+      "sha256": "500c603bf6b1f73b88946947bb24a8b1413586d9090275d80d4fa8b14d0c92b4"
+    },
+    {
+      "path": "en/train-00000-of-00019.parquet",
+      "bytes": 292662109,
+      "sha256": "c78d07958f4c7a463cc69f849df3fa023ee4a8584581458fdf207cd245499a62"
+    },
+    {
+      "path": "en/train-00001-of-00019.parquet",
+      "bytes": 293008855,
+      "sha256": "aeee305a291d62347342f0f9b550989d1e7b967f3cf5e1a01115ea8031f05288"
+    },
+    {
+      "path": "en/train-00002-of-00019.parquet",
+      "bytes": 292921438,
+      "sha256": "ef47da9985e8a929e27dfc94d15529d84dfb56e822fa6e146e92cae29e71ed4c"
+    },
+    {
+      "path": "en/train-00003-of-00019.parquet",
+      "bytes": 293164247,
+      "sha256": "30f3486d4f006c5e4ce50a92f1873b6125434f2883dca25bbabfa16073210115"
+    },
+    {
+      "path": "en/train-00004-of-00019.parquet",
+      "bytes": 291157463,
+      "sha256": "8594a95184849ab5b7dd75e494060e1b0d5e67e1e3f8bf486c410cf7a2910a9f"
+    },
+    {
+      "path": "en/train-00005-of-00019.parquet",
+      "bytes": 293404780,
+      "sha256": "5a177308bc924a1a9f69d7721a3f1c937b5ffe03307edc1cd436ba6691a01ea6"
+    },
+    {
+      "path": "en/train-00006-of-00019.parquet",
+      "bytes": 290770171,
+      "sha256": "7cee50578a518e5652a578598bda09cb4c06c940a9c72494b97e5cd212585659"
+    },
+    {
+      "path": "en/train-00007-of-00019.parquet",
+      "bytes": 294187640,
+      "sha256": "f32be8857f82d8d499139b885a8cf7be52dfe48194650ec66cee2b340abeb348"
+    },
+    {
+      "path": "en/train-00008-of-00019.parquet",
+      "bytes": 293810591,
+      "sha256": "400378065d969322745173e1deca6a1aae6853fd8411ff73e11ba22e83717296"
+    },
+    {
+      "path": "en/train-00009-of-00019.parquet",
+      "bytes": 292945249,
+      "sha256": "2dc4bf7fd00ef1a9d8fb36a232190c155e4da9d9815e4e27619bd6c5c1093342"
+    },
+    {
+      "path": "en/train-00010-of-00019.parquet",
+      "bytes": 293482891,
+      "sha256": "03fb7f5745d7a73bb5c0cafa4d7e69f9b5372a0e39ff70d16f2ec69dd85139ee"
+    },
+    {
+      "path": "en/train-00011-of-00019.parquet",
+      "bytes": 292662959,
+      "sha256": "d15359299627a545d6f16a1d72fa3f5cd7211e55cc8d16d440f9d1bef68e6559"
+    },
+    {
+      "path": "en/train-00012-of-00019.parquet",
+      "bytes": 292706728,
+      "sha256": "e39b4b0216e3809cf8b4fb4e0ffa57e44eba8b1f004e617a824a3220f7dc13eb"
+    },
+    {
+      "path": "en/train-00013-of-00019.parquet",
+      "bytes": 291886673,
+      "sha256": "011253f235a2edc50ad6d4a2e1927e0659a56a80ec2248cb9401efcdf5da5819"
+    },
+    {
+      "path": "en/train-00014-of-00019.parquet",
+      "bytes": 293363797,
+      "sha256": "4b3938989329b8b36f0ffc3bebbb9651cb016393273399a035cd79d300821c10"
+    },
+    {
+      "path": "en/train-00015-of-00019.parquet",
+      "bytes": 292255533,
+      "sha256": "d520a0d971da45ee1bd848186323418f6e04d84d22a0ae7110bb7ae8d05cbae1"
+    },
+    {
+      "path": "en/train-00016-of-00019.parquet",
+      "bytes": 292266499,
+      "sha256": "e590518067af825b4c178876c7f3fae55f51b913c9f86a78759e6d843e9e2a9d"
+    },
+    {
+      "path": "en/train-00017-of-00019.parquet",
+      "bytes": 292483305,
+      "sha256": "a2ad8596b02585d336a4ecab77d894616f3151715d19fdba6972c101633fb60b"
+    },
+    {
+      "path": "en/train-00018-of-00019.parquet",
+      "bytes": 293064118,
+      "sha256": "b67c2e9a970a4fc0053224af5a08e586ba09e769ef1ea7c411e2f3dcba64b06a"
+    },
+    {
+      "path": "en/validation-00000-of-00002.parquet",
+      "bytes": 155816478,
+      "sha256": "9021e6e064e10fbfb972ab6e2a3bb07a7074b94448b5782da40d44a1c5ee7130"
+    },
+    {
+      "path": "en/validation-00001-of-00002.parquet",
+      "bytes": 156517783,
+      "sha256": "fccd1ba95bbac574fe4d4f931783a96e2cd80e94b1f2a2e6ffde3bc46c2418a0"
+    }
+  ]
+}
